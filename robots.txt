@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lakewoodrestorationteam.com/sitemap.xml
